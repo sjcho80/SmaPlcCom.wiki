@@ -5,7 +5,7 @@ SCMI SMA-4k (SMA-4100R/SMA-4200R) APPLICATION과 PLC를 연동시켜주는 프�
 * [Mitsubishi] MELSEC MxComponent
 * [Mitsubishi] MELSEC McProtocol
 * [Simens] S7
-* (예정) LS XGT
+* [LS] XGT
 
 ## SMA-4k 통신 방법
 TCP/IP Socket을 이용하여 데이터를 전송합니다. IP와 Port 넘버 (기본 127.0.0.1/50001)를 설정해야 합니다.
